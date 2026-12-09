@@ -20,9 +20,6 @@ A Tetris piece trainer that quizzes you more on the pieces you keep mixing up. P
 A mobile study app that works like a scrolling feed, with spaced reviews and shared decks on Supabase.
 [Try it](https://trailcards.vercel.app)
 
-**[Resumatch](https://github.com/tanthai028/Resumatch)**
-A Chrome extension that reads a job posting and tells me which of my résumés to send. JavaScript, Manifest V3.
-
 **[TubeScript](https://github.com/tanthai028/yt-transcriber)**
 A Chrome extension and iPhone bookmarklet for searching and copying YouTube transcripts with clickable timestamps. TypeScript and React, with 69 unit tests against real YouTube responses.
 
